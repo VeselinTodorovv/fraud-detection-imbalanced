@@ -1,0 +1,22 @@
+# Data is obtained at runtime (or supplied locally) and is not versioned.
+data/
+
+# Large binary OOF caches and runtime logs (regenerated locally).
+results/*.pkl
+results/run.log
+
+# Virtual environments, caches, and temporary artifacts.
+.venv/
+venv/
+env/
+.tmp/
+.tmp_run/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+docs/_documentation.html
+
+# OS / editor noise.
+.DS_Store
+Thumbs.db

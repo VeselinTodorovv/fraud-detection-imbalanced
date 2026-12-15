@@ -1,0 +1,13 @@
+numpy>=1.26
+pandas>=2.1
+scikit-learn>=1.4
+imbalanced-learn>=0.12
+xgboost>=2.0
+lightgbm>=4.0
+scipy>=1.11
+matplotlib>=3.8
+pytest>=8.0
+Markdown>=3.5
+jupyter>=1.0
+nbconvert>=7.0
+ipykernel>=6.0
